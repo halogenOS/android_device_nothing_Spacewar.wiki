@@ -4,7 +4,7 @@ You are responsible for what you do with your own device. With great freedom com
 Now to the installation instructions.
 
 **Requirements:**
-- 3.0 Firmware or newer (currently tested NOS3.0-250303-1817)
+- 3.2 Firmware or newer (currently tested NOS3.2 2026-04-16)
 
 **Instructions:**
 1. Download the boot.img and vendor_boot.img provided in the release
