@@ -10,6 +10,6 @@ Now to the installation instructions.
 1. Download the boot.img and vendor_boot.img provided in the release
 1. Use fastboot or your preferred way to flash both of these. (`fastboot flash boot boot.img && fastboot flash vendor_boot vendor_boot.img`). If you already have a compatible recovery installed (most lineage-based recoveries should work), this step is not required, but recommended.
 1. Reboot into recovery (do not change the slot before rebooting)
-1. If this is your first time flashing halogenOS, it's **highly recommended** to wipe data (factory reset) in recovery now. Upgrading from 15.2 is supported. Tested upgrade path is 14 → 15 → 15.1 → 15.2 → 16.0.
+1. If this is your first time flashing halogenOS, it's **highly recommended** to wipe data (factory reset) in recovery now. Upgrading from 15.2 is supported. Tested upgrade path is 14 → 15 → 15.1 → 15.2 → 16.0 → 16.2
 1. Apply update → Apply from ADB
 1. Sideload the ZIP from the release (`adb sideload halogenOS_Spacewar-...`)
